@@ -1,7 +1,7 @@
 # MTS2.fun
 
-> MTS2.fun is a clothing manufacturer based in Fukuyama, Hiroshima, Japan, making products in Japan (sewing, garment processing, OEM). This page announces our exhibition at FUKUYAMA VINTAGE COLLECTION 2026.
-> MTS2.fun(エムティーエスツー・ファン)は福山市で日本製の衣料品をつくる会社です。縫製・加工・OEMに対応しています。FUKUYAMA VINTAGE COLLECTION 2026 への出店をお知らせするページです。
+> MTS2.fun is a clothing manufacturer based in Fukuyama, Hiroshima, Japan, making products in Japan (sewing, garment processing, OEM). This page reports our exhibition at FUKUYAMA VINTAGE COLLECTION 2026, which has ended. Thank you to everyone who visited.
+> MTS2.fun(エムティーエスツー・ファン)は福山市で日本製の衣料品をつくる会社です。縫製・加工・OEMに対応しています。FUKUYAMA VINTAGE COLLECTION 2026 への出店のご報告ページです(開催は終了しました。ご来場ありがとうございました)。
 
 ## Key facts / 基本情報
 
@@ -10,17 +10,18 @@
 - Made in Japan, based in Fukuyama, Hiroshima / 日本製・広島県福山市
 - Inquiries / ご相談: OEM and manufacturing inquiries via Instagram DM / OEM・製造のご相談はInstagramのDMへ
 - Event / イベント名: FUKUYAMA VINTAGE COLLECTION 2026 (marché & festival / マルシェ・フェス)
+- Status / 状況: Ended. Next event will be announced on Instagram. / 終了。次回の出店はInstagramでお知らせします。
 - Dates / 日程: 2026-11-28 (Sat) and 2026-11-29 (Sun) / 2026年11月28日(土)・29日(日)
 - Hours / 時間: 11:00–16:00 both days, JST / 両日 11:00〜16:00
 - Venue / 会場: Fukuyama Central Park (福山市中央公園), Fukuyama, Hiroshima, Japan / 広島県福山市
-- Booth / ブース: No. 41 (venue map is on the page) / 41番(会場マップはページ内に掲載)
+- Booth / ブース: No. 41 / 41番
 - Payment / お支払い: Cash only / 現金のみ
 - Prices are not listed on the page. / 価格は掲載していません。
-- Details may change; check Instagram for the latest information. / 内容は変更になる場合があります。最新情報はInstagramをご確認ください。
+- Check Instagram for the latest information. / 最新情報はInstagramをご確認ください。
 
 ## Links / リンク
 
-- [Landing page / LP](https://mts2fun.github.io/mts2fun-lp/): bilingual (Japanese/English) event announcement with photos of the atelier at work
+- [Landing page / LP](https://mts2fun.github.io/mts2fun-lp/): bilingual (Japanese/English) event report with photos of the atelier and our booth
 - [MTS2.fun on Instagram](https://www.instagram.com/mts2.fun/): latest updates and work-in-progress photos / 最新情報・制作風景
 - [Event organizer on Instagram](https://www.instagram.com/fukuyama_vintage_collection/): organizer's official updates / 主催者の最新情報
 - [Event listing (third-party)](https://info-fukuyama.com/event/72o221c3m42u888a96uf47p464): event calendar entry by info-fukuyama.com
