@@ -227,20 +227,27 @@ dd small{display:block;font-weight:500;font-size:.82rem}
 .sub{font-size:.85rem;text-align:center;margin-top:4px}
 
 /* OEM・ODMのご相談 */
-.biz-lead{text-align:center;font-size:.95rem;margin-bottom:22px}
-.biz h3{font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--gold);margin:30px 0 10px;text-align:center}
-.biz h3 .en{color:var(--cream)}
-.biz-list{list-style:none;padding:0;display:grid;gap:10px}
-.biz-list li{background:var(--white);color:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:12px 16px;font-weight:700;line-height:1.5}
-.biz-list li small{display:block;font-weight:500;font-size:.8rem}
-.biz-steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:12px}
-.biz-steps li{counter-increment:s;position:relative;background:var(--night);border:1.5px dashed var(--gold);border-radius:10px;padding:12px 16px 12px 52px;line-height:1.5}
-.biz-steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--red);color:var(--cream);display:grid;place-content:center;font-family:var(--display);font-weight:700}
-.biz-steps b{display:block}
-.biz-steps small{display:block;font-size:.8rem;opacity:.9}
-.works{background:var(--white);color:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:18px 20px;box-shadow:6px 6px 0 var(--red)}
-.works dl{grid-template-columns:5.2em 1fr}
-.works .note{margin-top:12px}
+.biz.sec{padding:32px 0}
+.biz h2{margin-bottom:16px}
+.biz-lead{text-align:center;font-size:.9rem;margin-bottom:14px;line-height:1.6}
+.biz h3{font-family:var(--display);font-weight:700;font-size:.95rem;color:var(--gold);margin:18px 0 8px;text-align:center;line-height:1.4}
+.biz h3 .en{color:var(--cream);font-size:.7em}
+.biz-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.biz-list li{background:var(--white);color:var(--ink);border:2px solid var(--gold);border-radius:8px;padding:8px 10px;font-weight:700;font-size:.82rem;line-height:1.4;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.biz-list li small{display:block;font-weight:500;font-size:.68rem;opacity:.85}
+.biz-steps{list-style:none;padding:0;counter-reset:s;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.biz-steps li{counter-increment:s;position:relative;background:var(--night);border:1.5px dashed var(--gold);border-radius:8px;padding:26px 4px 8px;text-align:center;font-weight:700;font-size:.72rem;line-height:1.35}
+.biz-steps li::before{content:counter(s);position:absolute;left:50%;top:6px;transform:translateX(-50%);width:18px;height:18px;border-radius:50%;background:var(--red);color:var(--cream);display:grid;place-content:center;font-family:var(--display);font-size:.7rem}
+.biz-steps small{display:block;font-weight:500;font-size:.6rem;opacity:.85;line-height:1.3}
+.works{background:var(--white);color:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:12px;box-shadow:4px 4px 0 var(--red)}
+.works-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;text-align:center}
+.works-row div{font-weight:700;font-size:.95rem;line-height:1.3}
+.works-row span{display:block;font-size:.65rem;font-weight:700;color:var(--cream);background:var(--red);border-radius:4px;padding:1px 0;margin-bottom:4px}
+.works-row small{display:block;font-weight:500;font-size:.65rem}
+.works .note{margin-top:8px;font-size:.72rem}
+.biz .links{margin-top:18px;gap:10px}
+.biz .btn.small{padding:6px 18px;font-size:.8rem}
+.biz-ask{text-align:center;font-size:.8rem;margin-top:14px;line-height:1.6}
 
 footer{margin-top:20px;text-align:center;font-size:.75rem;padding:0 20px 36px}
 footer .stripe{margin-bottom:26px}
@@ -301,45 +308,39 @@ footer .stripe{margin-bottom:26px}
   <section class="sec biz" id="oem" aria-labelledby="b" style="background:var(--night-2)">
     <div class="wrap">
       <h2 id="b">OEM・ODMのご相談<span class="en" lang="en">OEM / ODM Inquiries</span></h2>
-      <p class="biz-lead">福山市で、日本製の衣料品をつくっています。<br>試作から小ロット生産まで、お気軽にご相談ください。<span class="en" lang="en">Made in Fukuyama, Japan. From prototypes to small-lot production, please get in touch.</span></p>
+      <p class="biz-lead">試作から小ロット生産まで、お気軽にご相談ください。<span class="en" lang="en">From prototypes to small-lot production, please get in touch.</span></p>
 
       <h3>対応範囲<span class="en" lang="en">What We Do</span></h3>
       <ul class="biz-list">
-        <li>サンプル縫製(試作・パターン確認)<small lang="en">Sample sewing (prototypes &amp; pattern checks)</small></li>
-        <li>小ロット生産(10枚から)<small lang="en">Small-lot production (from 10 pieces)</small></li>
-        <li>OEM・ODM(企画からのご相談も可)<small lang="en">OEM / ODM (we can also help from the planning stage)</small></li>
-        <li>リペア・リメイク・カスタム<small lang="en">Repair, remake &amp; custom work</small></li>
+        <li>サンプル縫製<small lang="en">Sample sewing</small></li>
+        <li>小ロット生産(10枚から)<small lang="en">Small lots (from 10 pieces)</small></li>
+        <li>OEM・ODM<small lang="en">OEM / ODM</small></li>
+        <li>リペア・リメイク・カスタム<small lang="en">Repair, remake &amp; custom</small></li>
       </ul>
 
       <h3>ご依頼の流れ<span class="en" lang="en">How It Works</span></h3>
       <ol class="biz-steps">
-        <li><b>ご相談</b>内容・数量・ご予算・希望納期をお知らせください<small lang="en">Inquiry: tell us what, how many, budget and timing</small></li>
-        <li><b>ヒアリング・お見積り</b>仕様を確認し、お見積りをご提示します<small lang="en">Consultation &amp; quote</small></li>
-        <li><b>サンプル製作</b>確認・修正を行います<small lang="en">Sample making &amp; revisions</small></li>
-        <li><b>本生産</b><small lang="en">Production</small></li>
-        <li><b>検品・納品</b><small lang="en">Inspection &amp; delivery</small></li>
+        <li>ご相談<small lang="en">Inquiry</small></li>
+        <li>お見積り<small lang="en">Quote</small></li>
+        <li>サンプル<small lang="en">Sample</small></li>
+        <li>本生産<small lang="en">Production</small></li>
+        <li>検品・納品<small lang="en">Delivery</small></li>
       </ol>
 
       <h3>製作事例<span class="en" lang="en">Works</span></h3>
       <div class="works">
-        <dl>
-          <dt>品目<span class="en" lang="en">Item</span></dt><dd>デニムパンツ<small lang="en">Denim pants</small></dd>
-          <dt>ロット<span class="en" lang="en">Lot</span></dt><dd>10枚<small lang="en">10 pieces</small></dd>
-          <dt>納期<span class="en" lang="en">Lead time</span></dt><dd>3週間<small lang="en">3 weeks</small></dd>
-        </dl>
-        <p class="note">最小ロットは10枚からです。内容により変わりますので、まずはご相談ください。<br><span lang="en">Minimum lot is 10 pieces. Lead times vary by project, so please ask.</span></p>
+        <div class="works-row">
+          <div><span>品目 <i lang="en" style="font-style:normal">Item</i></span>デニムパンツ<small lang="en">Denim pants</small></div>
+          <div><span>ロット <i lang="en" style="font-style:normal">Lot</i></span>10枚<small lang="en">10 pieces</small></div>
+          <div><span>納期 <i lang="en" style="font-style:normal">Lead time</i></span>3週間<small lang="en">3 weeks</small></div>
+        </div>
+        <p class="note center">最小ロットは10枚から。内容により変わりますのでご相談ください。<span class="en" lang="en">Minimum lot: 10 pieces. Lead times vary by project.</span></p>
       </div>
-      <p class="center more"><a class="btn small" href="https://www.instagram.com/mts2.fun/" target="_blank" rel="noopener">製作の様子はInstagramへ<span class="en" lang="en">See our work on Instagram</span></a></p>
 
-      <h3>ご相談の前に<span class="en" lang="en">Before You Message Us</span></h3>
-      <ul class="biz-list">
-        <li>商品の種類・イメージ(写真や参考画像があれば添付)<small lang="en">Item type and image (photos or references help)</small></li>
-        <li>ご希望の数量<small lang="en">Quantity</small></li>
-        <li>ご予算感<small lang="en">Budget</small></li>
-        <li>ご希望の納期<small lang="en">Desired delivery date</small></li>
-      </ul>
+      <p class="biz-ask">ご相談の際は、品目・数量・ご予算・希望納期をお知らせください。<span class="en" lang="en">Please tell us the item, quantity, budget and desired delivery date.</span></p>
       <div class="links">
         <a class="btn red" href="https://www.instagram.com/mts2.fun/" target="_blank" rel="noopener">InstagramのDMでご相談<span class="en" lang="en">Inquire via Instagram DM</span></a>
+        <a class="btn small" href="https://www.instagram.com/mts2.fun/" target="_blank" rel="noopener">製作の様子はInstagramへ<span class="en" lang="en">See our work on Instagram</span></a>
       </div>
     </div>
   </section>
