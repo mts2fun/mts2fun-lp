@@ -226,6 +226,22 @@ dd small{display:block;font-weight:500;font-size:.82rem}
 .mono-card:hover .polaroid,.mono-card:focus-visible .polaroid{transform:rotate(0)}
 .sub{font-size:.85rem;text-align:center;margin-top:4px}
 
+/* OEM・ODMのご相談 */
+.biz-lead{text-align:center;font-size:.95rem;margin-bottom:22px}
+.biz h3{font-family:var(--display);font-weight:700;font-size:1.05rem;color:var(--gold);margin:30px 0 10px;text-align:center}
+.biz h3 .en{color:var(--cream)}
+.biz-list{list-style:none;padding:0;display:grid;gap:10px}
+.biz-list li{background:var(--white);color:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:12px 16px;font-weight:700;line-height:1.5}
+.biz-list li small{display:block;font-weight:500;font-size:.8rem}
+.biz-steps{list-style:none;padding:0;counter-reset:s;display:grid;gap:12px}
+.biz-steps li{counter-increment:s;position:relative;background:var(--night);border:1.5px dashed var(--gold);border-radius:10px;padding:12px 16px 12px 52px;line-height:1.5}
+.biz-steps li::before{content:counter(s);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:28px;height:28px;border-radius:50%;background:var(--red);color:var(--cream);display:grid;place-content:center;font-family:var(--display);font-weight:700}
+.biz-steps b{display:block}
+.biz-steps small{display:block;font-size:.8rem;opacity:.9}
+.works{background:var(--white);color:var(--ink);border:2px solid var(--gold);border-radius:10px;padding:18px 20px;box-shadow:6px 6px 0 var(--red)}
+.works dl{grid-template-columns:5.2em 1fr}
+.works .note{margin-top:12px}
+
 footer{margin-top:20px;text-align:center;font-size:.75rem;padding:0 20px 36px}
 footer .stripe{margin-bottom:26px}
 
@@ -247,7 +263,6 @@ footer .stripe{margin-bottom:26px}
 <header class="hero">
   <span class="bauble l" aria-hidden="true"></span><span class="bauble r" aria-hidden="true"></span>
   <div class="wrap">
-    <span class="kicker">FUKUYAMA VINTAGE COLLECTION 2026 出店ありがとうございました<span class="en" lang="en">Thank you for visiting</span></span>
     <h1 class="logo" aria-label="MTS2.fun">MTS2<span class="p">.</span>fun</h1>
     <p class="tagline">福山市で、日本製の衣料品をつくる会社です。<span class="en" lang="en">A clothing manufacturer in Fukuyama, Hiroshima, making products in Japan.</span></p>
     <p class="trade">縫製・加工・OEM<span class="en" lang="en">Sewing, garment processing &amp; OEM</span></p>
@@ -283,7 +298,61 @@ footer .stripe{margin-bottom:26px}
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="i" style="background:var(--night-2)">
+  <section class="sec biz" id="oem" aria-labelledby="b" style="background:var(--night-2)">
+    <div class="wrap">
+      <h2 id="b">OEM・ODMのご相談<span class="en" lang="en">OEM / ODM Inquiries</span></h2>
+      <p class="biz-lead">福山市で、日本製の衣料品をつくっています。<br>試作から小ロット生産まで、お気軽にご相談ください。<span class="en" lang="en">Made in Fukuyama, Japan. From prototypes to small-lot production, please get in touch.</span></p>
+
+      <h3>対応範囲<span class="en" lang="en">What We Do</span></h3>
+      <ul class="biz-list">
+        <li>サンプル縫製(試作・パターン確認)<small lang="en">Sample sewing (prototypes &amp; pattern checks)</small></li>
+        <li>小ロット生産(10枚から)<small lang="en">Small-lot production (from 10 pieces)</small></li>
+        <li>OEM・ODM(企画からのご相談も可)<small lang="en">OEM / ODM (we can also help from the planning stage)</small></li>
+        <li>リペア・リメイク・カスタム<small lang="en">Repair, remake &amp; custom work</small></li>
+      </ul>
+
+      <h3>選ばれる理由<span class="en" lang="en">Why MTS2.fun</span></h3>
+      <ul class="biz-list">
+        <li>試作から量産まで一貫して対応<small lang="en">One team from prototype to production</small></li>
+        <li>小ロットでも品質を落とさない縫製<small lang="en">Quality sewing, even in small lots</small></li>
+        <li>自社ブランド(-mono-・CAPLIORE)で培った企画・素材の知識<small lang="en">Planning and fabric know-how from our own brands, -mono- and CAPLIORE</small></li>
+        <li>仕様書がなくても、アイデア段階からご相談OK<small lang="en">No spec sheet needed. Ideas are welcome.</small></li>
+      </ul>
+
+      <h3>ご依頼の流れ<span class="en" lang="en">How It Works</span></h3>
+      <ol class="biz-steps">
+        <li><b>ご相談</b>内容・数量・ご予算・希望納期をお知らせください<small lang="en">Inquiry: tell us what, how many, budget and timing</small></li>
+        <li><b>ヒアリング・お見積り</b>仕様を確認し、お見積りをご提示します<small lang="en">Consultation &amp; quote</small></li>
+        <li><b>サンプル製作</b>確認・修正を行います<small lang="en">Sample making &amp; revisions</small></li>
+        <li><b>本生産</b><small lang="en">Production</small></li>
+        <li><b>検品・納品</b><small lang="en">Inspection &amp; delivery</small></li>
+      </ol>
+
+      <h3>製作事例<span class="en" lang="en">Works</span></h3>
+      <div class="works">
+        <dl>
+          <dt>品目<span class="en" lang="en">Item</span></dt><dd>デニムパンツ<small lang="en">Denim pants</small></dd>
+          <dt>ロット<span class="en" lang="en">Lot</span></dt><dd>10枚<small lang="en">10 pieces</small></dd>
+          <dt>納期<span class="en" lang="en">Lead time</span></dt><dd>3週間<small lang="en">3 weeks</small></dd>
+        </dl>
+        <p class="note">最小ロットは10枚からです。内容により変わりますので、まずはご相談ください。<br><span lang="en">Minimum lot is 10 pieces. Lead times vary by project, so please ask.</span></p>
+      </div>
+      <p class="center more"><a class="btn small" href="https://www.instagram.com/mts2.fun/" target="_blank" rel="noopener">製作の様子はInstagramへ<span class="en" lang="en">See our work on Instagram</span></a></p>
+
+      <h3>ご相談の前に<span class="en" lang="en">Before You Message Us</span></h3>
+      <ul class="biz-list">
+        <li>商品の種類・イメージ(写真や参考画像があれば添付)<small lang="en">Item type and image (photos or references help)</small></li>
+        <li>ご希望の数量<small lang="en">Quantity</small></li>
+        <li>ご予算感<small lang="en">Budget</small></li>
+        <li>ご希望の納期<small lang="en">Desired delivery date</small></li>
+      </ul>
+      <div class="links">
+        <a class="btn red" href="https://www.instagram.com/mts2.fun/" target="_blank" rel="noopener">InstagramのDMでご相談<span class="en" lang="en">Inquire via Instagram DM</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="i">
     <div class="wrap">
       <h2 id="i">出店のご報告<span class="en" lang="en">Event Report</span></h2>
       <div class="ticket">
@@ -303,7 +372,7 @@ footer .stripe{margin-bottom:26px}
       </ul>
       <div class="links">
         <a class="btn red" href="https://www.instagram.com/mts2.fun/" target="_blank" rel="noopener">Instagram @mts2.fun<span class="en" lang="en">Next event news</span></a>
-        <p class="sub">OEM・製造のご相談は、InstagramのDMへ<br><span lang="en">For OEM and manufacturing inquiries, please DM us on Instagram.</span></p>
+        <p class="sub"><a href="#oem">OEM・製造のご相談はこちら</a>(InstagramのDMへ)<br><span lang="en">For OEM and manufacturing inquiries, please DM us on Instagram.</span></p>
         <p class="sub"><a href="https://www.instagram.com/fukuyama_vintage_collection/" target="_blank" rel="noopener">イベント主催 / Organizer: @fukuyama_vintage_collection</a></p>
       </div>
     </div>
